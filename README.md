@@ -50,46 +50,7 @@ frontend/
     pages/
 ```
 
-## Setup
 
-### 1) Backend
-
-```bash
-cd backend
-cp .env.example .env
-npm install
-```
-
-Update `MONGO_URI` and `JWT_SECRET` in `.env`.
-
-Seed database:
-
-```bash
-npm run seed
-```
-
-Run API:
-
-```bash
-npm run dev
-```
-
-Backend URL: `http://localhost:5000`
-
-### 2) Frontend
-
-```bash
-cd frontend
-cp .env.example .env
-npm install
-npm run dev
-```
-
-Frontend URL: `http://localhost:5173`
-
-## API Documentation
-
-Base URL: `http://localhost:5000/api`
 
 ### Auth
 
